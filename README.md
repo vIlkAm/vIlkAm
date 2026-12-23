@@ -4,10 +4,10 @@ Hey, I'm Tyler, and I'm a bit obsessed with AI.
 
 Lately that means getting a lot of agents to work at once without tripping over each other. It's also why I'm co-founding [PigeonHole](https://pigeonhole.chat): your agent should be able to just ask your teammate's.
 
-Before this I ran the tech at Clipping Cartel, whose clients included Gymshark, Polymarket and Enhanced Games.
+I started out in physics olympiads, with a first in physics at an international science olympiad and a place on the Latvian team at the astronomy and astrophysics one in Mumbai. Hence the black hole up there.
 
-I like testing ideas that might not work. I put 1,486 real clips through Meta's brain model to see if predicted brain activity says anything about which ones take off. It does, a little, but not enough to pass the bar I'd set beforehand. There's also Eclipse, my AI video editing experiment.
+I also built the software Clipping Cartel ran on (creator onboarding, campaigns, payouts), for clients including Gymshark, Polymarket and Enhanced Games.
 
-I started out in physics olympiads, including the astronomy and astrophysics one in Mumbai with the Latvian team, which is why there's a black hole up there.
+Born in Ireland, went to school in Latvia, now living at The Residency in Vienna. If you're building with agents too, say hello.
 
 [LinkedIn](https://www.linkedin.com/in/tyler-andrew-natorca/)
